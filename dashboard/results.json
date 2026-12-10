@@ -1,7 +1,22 @@
 {
- "generated": "2026-12-09 19:16",
+ "generated": "2026-12-10 21:10",
  "min_score": 70,
  "jobs": [
+  {
+   "source": "platsbanken-stockholm",
+   "country": "SE",
+   "title": "SAP Program Manager",
+   "org": "KUBO International AB",
+   "url": "https://kubo.traffit.com/public/an/a900bb3ca0db5211e43ca6f5b65869b450794a3639773d3d?source=career_page",
+   "snippet": "Ready to own the go-live of a major SAP S/4HANA transition? A large bank in the Nordics is preparing a big-bang migration covering 22 company codes, with dependencies across business, data, integrations, infrastructure and operations. As a SAP Program Manager focused on cutover, you'll take end-to-end ownership of cutover planning, run the rehearsals and lead the programme safely through the go-live weekend. You'll work closely with the implementation partner's cutover lead and drive activities across business, technology and operational teams. If you combine deep cutover experience with a hands-on, structured approach, this role could be your next challenge.\nKey responsibilities\n•        Develop and own the end-to-end cutover strategy, detailed runbook and integrated plan across all workstreams and 22 company codes.\n•        Set up cutover governance, including RACI, communication and escalation paths, decision rights and go/no-go criteria.\n•        Coordinate business, data migration, integration, infrastructure and operational readiness activities into one executable plan.\n•        Prepare and run cutover rehearsals and the dress rehearsal, making sure lessons learned are addressed before production cutover.\n•        Plan reconciliation, validation, contingency and rollback, and secure readiness sign-offs within the agreed downtime window.\n•        Report cutover readiness, risks and key decisions to programme leadership, and build hypercare handover into the plan.\nIdeal candidate profile\n•        Extensive hands-on experience leading complex SAP S/4HANA cutovers.\n•        Proven experience of building cutover strategies, runbooks and integrated plans across multiple workstreams.\n•        Solid experience with dress rehearsals, go/no-go decisions, and contingency and rollback planning.\n•        Proven ability to drive work across business, technology, implementation partners and operational teams.\n•        Fluent in English, with confidence reporting to programme leadership.\n•        Structured, hands-on and proactive, with strong stakeholder management skills.\n•        Nice to have: experience of big-bang transformations covering multiple company codes, and a background in finance processes, data migration or banking.\nConditions\n•        Location: Stockholm, Helsinki, Oslo.\n•        Work model: Hybrid, 50% remote.\n•        Start date: As soon as possible, January 2027 at the latest.\n•        End date: 31 July 2027, with possible extension.\n•        Wor",
+   "deadline": "2027-01-09T23:59:59",
+   "flags": [],
+   "matched": [
+    "migration"
+   ],
+   "score": 8,
+   "verdict": "SAP S/4HANA cutover-programleder i Stockholm/Helsinki/Oslo kræver dyb SAP-erfaring og svensk/norsk arbejdsmiljø — helt uden for Louis' profil og geografiske scope."
+  },
   {
    "source": "platsbanken-stockholm",
    "country": "SE",
