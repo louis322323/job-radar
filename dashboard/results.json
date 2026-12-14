@@ -1,7 +1,39 @@
 {
- "generated": "2026-12-13 20:14",
+ "generated": "2026-12-14 23:05",
  "min_score": 70,
  "jobs": [
+  {
+   "source": "byplanlab",
+   "country": "DK",
+   "title": "Slotsgade 1, 2. sal, 4800 Nykøbing F Plan- og Landdistriktsstyrelsen søger jurister til enheden: Rød løber for landkommuner Har du lyst til at arbejde med, hvordan Plan- og Landdistriktsstyrelsen sikrer realiseringen af flere projekter, der kan medvirke til at skabe lokal vækst og udvikling i landkommunerne? Og har du mod på at skulle sætte dig ind i lovgivning og regler på flere ressortområder, samt have det juridiske ansvar for at finde nye løsninger på aktuelle udfordringer? Så er du måske ny kollega i enheden: Rød løber for landkommuner. Ansøgningsfrist 10.01.27",
+   "org": "Dansk Byplanlab",
+   "url": "https://byplanlab.dk/da/job/plan-og-landdistriktsstyrelsen-soeger-jurister-til-enheden-roed-loeber-landkommuner",
+   "snippet": "Slotsgade 1, 2. sal, 4800 Nykøbing F Plan- og Landdistriktsstyrelsen søger jurister til enheden: Rød løber for landkommuner Har du lyst til at arbejde med, hvordan Plan- og Landdistriktsstyrelsen sikrer realiseringen af flere projekter, der kan medvirke til at skabe lokal vækst og udvikling i landkommunerne? Og har du mod på at skulle sætte dig ind i lovgivning og regler på flere ressortområder, samt have det juridiske ansvar for at finde nye løsninger på aktuelle udfordringer? Så er du måske ny kollega i enheden: Rød løber for landkommuner. Ansøgningsfrist 10.01.27",
+   "deadline": null,
+   "flags": [],
+   "matched": [
+    "landdistrikt"
+   ],
+   "score": 42,
+   "verdict": "Landdistriktsudvikling og lokal vækst er et godt emnematch, men rollen er en ren juridisk stilling med lovgivningsansvar, hvor Louis mangler den juridiske kernekompetence."
+  },
+  {
+   "source": "platsbanken-stockholm",
+   "country": "SE",
+   "title": "SAP S/4HANA Cutover Lead",
+   "org": "NDP IT AB",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31851701",
+   "snippet": "Plats: Stockholm.\nWe are looking for an experienced SAP S/4HANA Cutover Lead to plan and lead a big-bang migration across 22 company codes. The role owns the end-to-end cutover strategy, detailed plan and runbook, and coordinates business, technical, data migration, integration and infrastructure activities. Responsibilities include managing dependencies, risks and timelines, leading cutover rehearsals, preparing contingency and rollback plans, and ensuring readiness for go-live, operational handover and hypercare.\nThe role requires hands-on experience leading complex SAP S/4HANA cutovers, experience with large-scale or big-bang SAP implementations, and strong knowledge of data migration, integrations and financial processes. Strong stakeholder management, coordination and communication skills and fluent English are required.\nLocation — Stockholm, Helsinki or Copenhagen\nCommitment — Full-time\nStart — ASAP\nExpected duration — 6–7 months\nLanguage — Fluent English\nKey Responsibilities\nLead and coordinate the end-to-end cutover strategy, planning and execution.\nDevelop and maintain the detailed cutover plan and runbook.\nCoordinate business, technical, data migration, integration and infrastructure activities.\nManage dependencies, risks, timelines and go-live readiness.\nLead cutover rehearsals, contingency planning and rollback preparations.\nEnsure operational handover and hypercare readiness.\nRequired Experience\nProven hands-on experience leading complex SAP S/4HANA cutovers.\nExperience with large-scale or big-bang SAP implementations.\nStrong knowledge of data migration, integrations and financial processes.\nExcellent stakeholder management, coordination and communication skills.\nPlease submit with a updated CV, summary including relevant exeperience and rate.\nVi söker dig som har\nMinst 7 års relevant erfarenhet krävs\n\nOBS: För att underlätta urvalet, skriv gärna i ansökan\nNuvarande ort där du bor, och om du kan pendla eller flytta\nAntal års relevant arbetserfarenhet\nTidigaste startdatum / uppsägningstid\n\nOm ditt CV\nArbetsgivare använder idag maskinavläsning som första urval. För att ge dig bästa möjliga chans kan NDP AB komma att anpassa och förtydliga ditt CV mot uppdraget – utifrån det du själv berättat för oss, vi lägger aldrig till något som inte stämmer. Genom att söka godkänner du att vi behandlar och bearbetar ditt CV för detta ändamål enligt dataskyddsförordningen (GDPR).\nSkicka CV och några rader om dig till info@ndpconsult.se. Vi går igenom ansöknin",
+   "deadline": "2027-01-13T23:59:59",
+   "flags": [
+    "senior_signals"
+   ],
+   "matched": [
+    "migration"
+   ],
+   "score": 8,
+   "verdict": "Ren SAP S/4HANA cutover-konsulentrolle med krav om 7 års specialiseret erfaring og svensk/engelsk arbejdssprog — helt uden for Louis' profil og i øvrigt svensk-primær kontekst."
+  },
   {
    "source": "eurobrussels-migration",
    "country": "BE",
